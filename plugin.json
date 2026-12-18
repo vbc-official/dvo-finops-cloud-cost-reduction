@@ -1,0 +1,17 @@
+{
+  "name": "dvo-finops-cloud-cost-reduction",
+  "displayName": "Cloud FinOps Rightsizing, Spot Instances, and Egress Savings (Tối ưu chi phí Cloud FinOps: Rightsizing, Spot và giảm Egress)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dvo-finops-cloud-cost-reduction",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Cloud FinOps Rightsizing, Spot Instances, and Egress Savings | Tối ưu chi phí Cloud FinOps: Rightsizing, Spot và giảm Egress - Kiểm toán chi tiêu cloud để loại bỏ tài nguyên nhàn rỗi",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dvo-finops-cloud-cost-reduction (Tối ưu chi phí Cloud FinOps: Rightsizing, Spot và giảm Egress) to my current task",
+    "Validate inputs and checklist for dvo-finops-cloud-cost-reduction"
+  ]
+}
